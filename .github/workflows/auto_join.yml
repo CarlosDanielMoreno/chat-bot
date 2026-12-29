@@ -2,7 +2,7 @@ name: Auto Join YouTube Chat
 
 on:
   schedule:
-    - cron: '*/50 * * * *'
+    - cron: '23 * * * *'
   workflow_dispatch:
 
 jobs:
@@ -24,4 +24,5 @@ jobs:
           YT_REFRESH_TOKEN_2: ${{ secrets.YT_REFRESH_TOKEN_2 }}
           YT_VIDEO_ID: ${{ secrets.YT_VIDEO_ID }}
         run: python bot.py
+
 
