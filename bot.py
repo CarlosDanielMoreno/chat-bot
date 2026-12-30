@@ -38,3 +38,5 @@ def enviar_join(refresh_token, nombre_cuenta):
 enviar_join(os.environ["YT_REFRESH_TOKEN"], "Cuenta 1")
 time.sleep(5)
 enviar_join(os.environ["YT_REFRESH_TOKEN_2"], "Cuenta 2")
+time.sleep(5)
+enviar_join(os.environ["YT_REFRESH_TOKEN_3"], "Cuenta 3")
